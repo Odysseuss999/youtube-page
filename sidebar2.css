@@ -1,0 +1,15 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    width: 70px;
+}
+.sidebar-div {
+    background-color: lightgray;
+    height: 76px;
+    margin-bottom: 2px;
+}
+.sidebar-div img {
+    height: 30px;
+}
