@@ -3,13 +3,28 @@
     left: 0;
     bottom: 0;
     top: 55px;
-    width: 70px;
+    width: 76px;
 }
 .sidebar-div {
-    background-color: lightgray;
+    background-color: white;
     height: 76px;
-    margin-bottom: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .sidebar-div img {
-    height: 30px;
+    height: 25px;
+}
+.sidebar-div:hover  {
+    background-color: lightgray;
+    cursor: pointer;
+}
+.sidebar-div p {
+    margin: 5px;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sidebar-div .youtube-music-p {
+    font-size: 10px;
 }
