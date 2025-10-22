@@ -6,7 +6,7 @@
     width: 76px;
 }
 .sidebar-div {
-    background-color: white;
+    background-color: rgb(255,255,255);
     height: 76px;
     display: flex;
     flex-direction: column;
