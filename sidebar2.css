@@ -3,28 +3,33 @@
     left: 0;
     bottom: 0;
     top: 55px;
-    width: 76px;
+    width: 72px;
+    background-color: rgb(255,255,255);
 }
 .sidebar-div {
     background-color: rgb(255,255,255);
-    height: 76px;
+    height: 74px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 .sidebar-div img {
-    height: 25px;
+    margin-top: 5px;
+    height: 24px;
+    margin-bottom: 5px;
 }
 .sidebar-div:hover  {
-    background-color: lightgray;
     cursor: pointer;
+    background-color: rgb(230, 228, 228);
 }
-.sidebar-div p {
-    margin: 5px;
+.sidebar-div div {
     font-size: 10px;
     font-family: Arial, Helvetica, sans-serif;
 }
 .sidebar-div .youtube-music-p {
     font-size: 10px;
+}
+.home {
+    margin-top: 2px;
 }

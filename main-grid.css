@@ -1,0 +1,54 @@
+p {
+    font-family: roboto, arial;
+}
+.body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 38px;
+}
+.perfil {
+    display: flex;
+    flex-direction: row;
+}
+.imagen-previa {
+    margin-bottom: 8px;
+    position: relative;
+}
+.imagen-video-previa {
+    width: 100%;
+}
+.icono {
+    width: 55px;
+}
+.perfil-del-canal {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+.descripcion {
+    width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.descripcion-adicional {
+    width: 100%;
+    font-size: 12px;
+    color: rgb(96,96,96);
+    line-height: 18px;
+}
+.separacion {
+    margin-top: 8px;
+}
+.tiempo {
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+    background-color: black;
+    color: white;
+    font-size: 12px;
+    padding: 4px;
+    border-radius: 2px;
+    font-weight: 600;
+}
